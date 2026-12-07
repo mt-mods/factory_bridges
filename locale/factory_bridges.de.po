@@ -33,7 +33,7 @@ msgstr "Langes Geländer"
 
 #: nodes.lua:4
 msgid "Railing & pole (set 1)"
-msgstr ""
+msgstr "Geländer u. Stange (Satz 1)"
 
 #: nodes.lua:14
 msgid "Railing & pole (set 2)"
