@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-07-30 18:18-0500\n"
-"PO-Revision-Date: 2026-12-07 11:21+0000\n"
+"PO-Revision-Date: 2026-12-07 11:32+0000\n"
 "Last-Translator: Wuzzy <Wuzzy@disroot.org>\n"
 "Language-Team: German <https://translate.luanti.ch/projects/mt-mods/"
 "factory_bridges/de/>\n"
@@ -37,160 +37,160 @@ msgstr "Geländer u. Stange (Satz 1)"
 
 #: nodes.lua:14
 msgid "Railing & pole (set 2)"
-msgstr ""
+msgstr "Geländer u. Stange (Satz 2)"
 
 #: nodes.lua:24
 msgid "Railing & pole (set 3)"
-msgstr ""
+msgstr "Geländer u. Stange (Satz 3)"
 
 #: nodes.lua:34
 msgid "Railing & pole (set 4)"
-msgstr ""
+msgstr "Geländer u. Stange (Satz 4)"
 
 #: nodes.lua:44
 msgid "Railing & pole (set 5)"
-msgstr ""
+msgstr "Geländer u. Stange (Satz 5)"
 
 #: nodes.lua:54
 msgid "Railing & pole (set 5) diagonal"
-msgstr ""
+msgstr "Geländer u. Stange (Satz 5) diagonal"
 
 #: nodes.lua:64
 msgid "Railing & pole (set 6)"
-msgstr ""
+msgstr "Geländer u. Stange (Satz 6)"
 
 #: nodes.lua:74
 msgid "Railing & pole (set 7)"
-msgstr ""
+msgstr "Geländer u. Stange (Satz 7)"
 
 #: nodes.lua:84
 msgid "Railing & pole (set 8)"
-msgstr ""
+msgstr "Geländer u. Stange (Satz 8)"
 
 #: nodes.lua:94
 msgid "Railing & pole (set 9)"
-msgstr ""
+msgstr "Geländer u. Stange (Satz 9)"
 
 #: nodes.lua:104
 msgid "Railing & pole (set 10)"
-msgstr ""
+msgstr "Geländer u. Stange (Satz 10)"
 
 #: nodes.lua:114
 msgid "Railing & pole (set 11)"
-msgstr ""
+msgstr "Geländer u. Stange (Satz 11)"
 
 #: nodes.lua:124
 msgid "Railing & pole (set 12)"
-msgstr ""
+msgstr "Geländer u. Stange (Satz 12)"
 
 #: nodes.lua:134
 msgid "Railing & pole (set 13)"
-msgstr ""
+msgstr "Geländer u. Stange (Satz 13)"
 
 #: nodes.lua:144
 msgid "Railing & pole (set 14)"
-msgstr ""
+msgstr "Geländer u. Stange (Satz 14)"
 
 #: nodes.lua:154
 msgid "Railing & pole (set 15)"
-msgstr ""
+msgstr "Geländer u. Stange (Satz 15)"
 
 #: nodes.lua:165
 msgid "Steel slab"
-msgstr ""
+msgstr "Stahlplatte"
 
 #: nodes.lua:175
 msgid "Steel slab with railing (version 1)"
-msgstr ""
+msgstr "Stahlplatte mit Geländer (Version 1)"
 
 #: nodes.lua:185
 msgid "Steel slab with railing (version 2)"
-msgstr ""
+msgstr "Stahlplatte mit Geländer (Version 2)"
 
 #: nodes.lua:195
 msgid "Steel slab with railing (version 3)"
-msgstr ""
+msgstr "Stahlplatte mit Geländer (Version 3)"
 
 #: nodes.lua:205
 msgid "Steel slab with railing (version 4)"
-msgstr ""
+msgstr "Stahlplatte mit Geländer (Version 4)"
 
 #: nodes.lua:215
 msgid "Steel slab with railing (version 5)"
-msgstr ""
+msgstr "Stahlplatte mit Geländer (Version 5)"
 
 #: nodes.lua:225
 msgid "Steel slab with railing (version 6)"
-msgstr ""
+msgstr "Stahlplatte mit Geländer (Version 6)"
 
 #: nodes.lua:235
 msgid "Steel slab with railing (version 7)"
-msgstr ""
+msgstr "Stahlplatte mit Geländer (Version 7)"
 
 #: nodes.lua:245
 msgid "Steel slab with railing (version 8)"
-msgstr ""
+msgstr "Stahlplatte mit Geländer (Version 8)"
 
 #: nodes.lua:255
 msgid "Steel slab with railing (version 9)"
-msgstr ""
+msgstr "Stahlplatte mit Geländer (Version 9)"
 
 #: nodes.lua:265
 msgid "Steel slab with railing (version 10)"
-msgstr ""
+msgstr "Stahlplatte mit Geländer (Version 10)"
 
 #: nodes.lua:275
 msgid "Steel slab with railing (version 11)"
-msgstr ""
+msgstr "Stahlplatte mit Geländer (Version 11)"
 
 #: nodes.lua:285
 msgid "Steel slab with railing (version 12)"
-msgstr ""
+msgstr "Stahlplatte mit Geländer (Version 12)"
 
 #: nodes.lua:296
 msgid "Steel stair"
-msgstr ""
+msgstr "Stahltreppe"
 
 #: nodes.lua:306
 msgid "Steel stair with left railing"
-msgstr ""
+msgstr "Stahltreppe mit Geländer links"
 
 #: nodes.lua:316
 msgid "Steel stair with right railing"
-msgstr ""
+msgstr "Stahltreppe mit Geländer rechts"
 
 #: nodes.lua:326
 msgid "Steel stair with double railing"
-msgstr ""
+msgstr "Stahltreppe mit Geländer beidseitig"
 
 #: nodes.lua:337
 msgid "Steel trapdoor"
-msgstr ""
+msgstr "Stahlfalltür"
 
 #: nodes.lua:350
 msgid "Steel trapdoor (open)"
-msgstr ""
+msgstr "Stahlfalltür (offen)"
 
 #: nodes.lua:365
 msgid "Steel ladder"
-msgstr ""
+msgstr "Stahlleiter"
 
 #: nodes.lua:376
 msgid "Steel ladder with railing"
-msgstr ""
+msgstr "Stahlleiter mit Geländer"
 
 #: nodes.lua:387
 msgid "Steel ladder with railing (exit)"
-msgstr ""
+msgstr "Stahlleiter mit Geländer (Ausgang)"
 
 #: nodes.lua:397
 msgid "Steel ladder with railing (right-exit)"
-msgstr ""
+msgstr "Stahlleiter mit Geländer (Ausgang rechts)"
 
 #: nodes.lua:408
 msgid "Steel ladder with railing (left-exit)"
-msgstr ""
+msgstr "Stahlleiter mit Geländer (Ausgang links)"
 
 #: nodes.lua:419
 msgid "Steel ladder with railing (double-exit)"
-msgstr ""
+msgstr "Stahlleiter mit Geländer (Ausgänge beidseitig)"
